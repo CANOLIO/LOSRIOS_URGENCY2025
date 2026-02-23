@@ -53,7 +53,7 @@ Este proyecto analiza las atenciones de urgencia por causas respiratorias en la 
 <p align="center">
   <img src="evolucion_respiratoria.png" width="800" title="Evolución Temporal">
   <img src="heatmap_hospitales.png" width="800" title="Presión Asistencial por Hospital">
-  <img src="images/grafico_edades_comparativo.png" width="800" title="Análisis Demográfico con IC">
+  <img src="grafico_edades_comparativo.png" width="800" title="Análisis Demográfico">
 </p>
 
 ---
