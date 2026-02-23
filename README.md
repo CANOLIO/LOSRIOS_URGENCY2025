@@ -67,7 +67,7 @@ Este proyecto analiza las atenciones de urgencia por causas respiratorias en la 
 ### 5. Reproducibility
 ```bash
 # Clone the repository
-git clone <repository_url>
+git clone <https://github.com/CANOLIO/LOSRIOS_URGENCY2025>
 cd <repository_folder>
 
 # Setup environment
@@ -78,4 +78,4 @@ source venv/bin/activate
 pip install pandas seaborn matplotlib scipy
 
 # Run the ETL pipeline
-python src/p.py
+python BASE.py
